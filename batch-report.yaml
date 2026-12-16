@@ -1,0 +1,45 @@
+batch_id: "STAGE2"
+completed_tasks: ["CP1", "CP2", "CP3", "CP4"]
+blocked_tasks: []
+files_changed: {}
+upstream_artifacts_consumed: {}
+evidence_mapping: {}
+traceability:
+  - requirement: "Stage 2 PDF ingestion and chunking"
+    plan_item: "CP1"
+    task: "CP1"
+    files: ["apps/services/core/agentinsure_core/rag/pdf_parser.py", "apps/services/core/agentinsure_core/rag/text_cleaner.py", "apps/services/core/agentinsure_core/rag/chunker.py"]
+    status: "completed"
+  - requirement: "Stage 2 embeddings and FAISS"
+    plan_item: "CP2"
+    task: "CP2"
+    files: ["apps/services/core/agentinsure_core/rag/embeddings.py", "apps/services/core/agentinsure_core/rag/vector_store.py"]
+    status: "completed"
+  - requirement: "Stage 2 API integration"
+    plan_item: "CP3"
+    task: "CP3"
+    files: ["apps/services/api/documents.py", "apps/services/api/retrieval.py", "apps/services/api/questions.py"]
+    status: "completed"
+  - requirement: "Stage 2 evaluation and documentation"
+    plan_item: "CP4"
+    task: "CP4"
+    files: ["eval/golden_questions.json", "eval/evaluate_retrieval.py", "docs/RAG_ARCHITECTURE.md"]
+    status: "completed"
+protocol_violation: false
+errors: []
+warnings:
+  - "No live LLM provider credentials were configured, so grounded generation is verified only in fallback mode."
+  - "A synthetic two-page health policy was created and ingested as policy ID 2 with 3 chunks."
+test_results:
+  pytest:
+    command: "python -m pytest -q"
+    passed: 13
+    failed: 0
+    skipped: 0
+    failures: []
+  frontend:
+    command: "npm test && npm run build"
+    passed: 2
+    failed: 0
+    skipped: 0
+    failures: []

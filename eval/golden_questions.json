@@ -1,0 +1,22 @@
+[
+  {"question_id":"health-001","question":"Who is eligible for the health insurance policy?","expected_policy_type":"health","expected_clause_keywords":["eligibility","insured person"]},
+  {"question_id":"health-002","question":"What is covered during hospitalization?","expected_policy_type":"health","expected_clause_keywords":["hospitalization","coverage"]},
+  {"question_id":"health-003","question":"Is there a room rent limit and what is it?","expected_policy_type":"health","expected_clause_keywords":["room rent","limit"]},
+  {"question_id":"health-004","question":"What maternity benefits are available and what waiting period applies?","expected_policy_type":"health","expected_clause_keywords":["maternity","waiting period"]},
+  {"question_id":"health-005","question":"What waiting periods apply to the policy?","expected_policy_type":"health","expected_clause_keywords":["waiting period"]},
+  {"question_id":"health-006","question":"How are pre-existing diseases covered?","expected_policy_type":"health","expected_clause_keywords":["pre-existing","waiting period"]},
+  {"question_id":"health-007","question":"Which medical expenses are excluded?","expected_policy_type":"health","expected_clause_keywords":["exclusions","not covered"]},
+  {"question_id":"health-008","question":"How does a cashless claim work?","expected_policy_type":"health","expected_clause_keywords":["cashless","claim"]},
+  {"question_id":"health-009","question":"How should I submit a reimbursement claim?","expected_policy_type":"health","expected_clause_keywords":["reimbursement","documents"]},
+  {"question_id":"health-010","question":"Does the policy cover ambulance charges?","expected_policy_type":"health","expected_clause_keywords":["ambulance","coverage"]},
+  {"question_id":"health-011","question":"Which day-care procedures are covered?","expected_policy_type":"health","expected_clause_keywords":["day care","procedure"]},
+  {"question_id":"health-012","question":"How can the policy be renewed?","expected_policy_type":"health","expected_clause_keywords":["renewal","grace period"]},
+  {"question_id":"life-001","question":"Who can buy the term life insurance policy?","expected_policy_type":"term life","expected_clause_keywords":["eligibility","entry age"]},
+  {"question_id":"life-002","question":"What is the sum assured?","expected_policy_type":"term life","expected_clause_keywords":["sum assured","benefit"]},
+  {"question_id":"life-003","question":"How is the premium calculated?","expected_policy_type":"term life","expected_clause_keywords":["premium","calculation"]},
+  {"question_id":"life-004","question":"How is the death benefit paid?","expected_policy_type":"term life","expected_clause_keywords":["death benefit","nominee"]},
+  {"question_id":"life-005","question":"When may the policy be terminated?","expected_policy_type":"term life","expected_clause_keywords":["termination","lapse"]},
+  {"question_id":"life-006","question":"What is the premium grace period?","expected_policy_type":"term life","expected_clause_keywords":["grace period","premium"]},
+  {"question_id":"life-007","question":"Which documents are required to file a claim?","expected_policy_type":"term life","expected_clause_keywords":["claim","documents"]},
+  {"question_id":"general-001","question":"Where can I find general policy clarification?","expected_policy_type":"general","expected_clause_keywords":["definitions","clarification"]}
+]

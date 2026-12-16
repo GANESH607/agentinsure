@@ -1,0 +1,20 @@
+"""Versioned API routes."""
+
+from fastapi import APIRouter, Depends, HTTPException
+from sqlalchemy import text
+from sqlalchemy.exc import SQLAlchemyError
+from sqlalchemy.orm import Session
+
+from agentinsure_core.database.session import get_db
+
+router = APIRouter()
+
+
+@router.get("/health", tags=["health"])
+def health_check(db: Session = Depends(get_db)) -> dict[str, str]:
+    """Report service and database readiness."""
+    try:
+        db.execute(text("SELECT 1"))
+    except SQLAlchemyError as exc:
+        raise HTTPException(status_code=503, detail="Database unavailable") from exc
+    return {"status": "ok", "database": "connected"}

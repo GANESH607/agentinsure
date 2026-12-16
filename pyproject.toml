@@ -1,0 +1,10 @@
+[project]
+name = "agentinsure"
+version = "0.1.0"
+description = "AI-powered voice-and-chat insurance assistant foundation"
+requires-python = ">=3.11,<3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["backend", "backend/core"]
+testpaths = ["tests"]
+
